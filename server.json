@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/last-frost-date-hardiness-zone-mcp",
   "title": "Last Frost Date and Hardiness Zone MCP",
   "description": "Last frost dates, USDA hardiness zone by ZIP, frost forecast and a vegetable planting calendar.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/last-frost-date-hardiness-zone-mcp",
     "source": "github"
@@ -13,5 +13,6 @@
       "type": "streamable-http",
       "url": "https://last-frost-date-hardiness-zone-mcp.lipmichal.workers.dev/mcp"
     }
-  ]
+  ],
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/last-frost-date-hardiness-zone-mcp/"
 }
